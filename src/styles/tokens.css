@@ -1,0 +1,155 @@
+/* =====================================================
+   Campus Companion — Design Tokens
+   ===================================================== */
+
+:root {
+  /* ── Colour palette ── */
+  --color-primary:        #6366f1;
+  --color-primary-dark:   #4f46e5;
+  --color-primary-light:  #818cf8;
+  --color-accent:         #06b6d4;
+  --color-accent-dark:    #0891b2;
+  --color-success:        #22c55e;
+  --color-success-bg:     #dcfce7;
+  --color-warning:        #f59e0b;
+  --color-warning-bg:     #fef3c7;
+  --color-danger:         #ef4444;
+  --color-danger-bg:      #fee2e2;
+
+  /* ── Semantic surfaces (light mode) ── */
+  --color-bg:             #f8fafc;
+  --color-surface:        #ffffff;
+  --color-surface-raised: #f1f5f9;
+  --color-surface-hover:  #e2e8f0;
+  --color-border:         #e2e8f0;
+  --color-border-focus:   #6366f1;
+  --color-text-primary:   #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted:     #94a3b8;
+  --color-text-inverse:   #ffffff;
+
+  /* ── Sidebar ── */
+  --sidebar-width:        240px;
+  --sidebar-rail-width:   64px;
+  --sidebar-bg:           #1e1b4b;
+  --sidebar-bg-hover:     #2d2a6e;
+  --sidebar-text:         #c7d2fe;
+  --sidebar-text-muted:   #818cf8;
+  --sidebar-active-bg:    #6366f1;
+  --sidebar-active-text:  #ffffff;
+  --sidebar-border:       #312e81;
+
+  /* ── Priority colours ── */
+  --priority-high:        #ef4444;
+  --priority-high-bg:     #fee2e2;
+  --priority-medium:      #f59e0b;
+  --priority-medium-bg:   #fef3c7;
+  --priority-low:         #22c55e;
+  --priority-low-bg:      #dcfce7;
+
+  /* ── Subject tag colours (cycling palette) ── */
+  --subject-1: #6366f1; --subject-1-bg: #eef2ff;
+  --subject-2: #06b6d4; --subject-2-bg: #ecfeff;
+  --subject-3: #f59e0b; --subject-3-bg: #fffbeb;
+  --subject-4: #ec4899; --subject-4-bg: #fdf2f8;
+  --subject-5: #22c55e; --subject-5-bg: #f0fdf4;
+  --subject-6: #8b5cf6; --subject-6-bg: #f5f3ff;
+
+  /* ── Typography ── */
+  --font-sans:   'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs:    0.6875rem;  /* 11px */
+  --text-sm:    0.8125rem;  /* 13px */
+  --text-base:  0.9375rem;  /* 15px */
+  --text-lg:    1.0625rem;  /* 17px */
+  --text-xl:    1.1875rem;  /* 19px */
+  --text-2xl:   1.375rem;   /* 22px */
+  --text-3xl:   1.75rem;    /* 28px */
+  --text-4xl:   2.125rem;   /* 34px */
+
+  --font-weight-normal:   400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+
+  --line-height-tight:  1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* ── Spacing scale (4 px base) ── */
+  --space-0:  0;
+  --space-1:  0.25rem;   /* 4px  */
+  --space-2:  0.5rem;    /* 8px  */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1rem;      /* 16px */
+  --space-5:  1.25rem;   /* 20px */
+  --space-6:  1.5rem;    /* 24px */
+  --space-8:  2rem;      /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+  --space-20: 5rem;      /* 80px */
+
+  /* ── Border radius ── */
+  --radius-xs:  0.125rem;
+  --radius-sm:  0.25rem;
+  --radius-md:  0.5rem;
+  --radius-lg:  0.75rem;
+  --radius-xl:  1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 24px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.06);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.14);
+
+  /* ── Transitions ── */
+  --transition-fast:   150ms ease;
+  --transition-normal: 200ms ease;
+  --transition-slow:   300ms ease;
+
+  /* ── Z-index scale ── */
+  --z-base:    0;
+  --z-raised:  10;
+  --z-dropdown: 100;
+  --z-sticky:  200;
+  --z-overlay: 300;
+  --z-modal:   400;
+  --z-toast:   500;
+}
+
+/* ── Dark mode overrides ── */
+[data-theme="dark"] {
+  --color-bg:             #0f172a;
+  --color-surface:        #1e293b;
+  --color-surface-raised: #2d3748;
+  --color-surface-hover:  #374151;
+  --color-border:         #334155;
+  --color-border-focus:   #818cf8;
+  --color-text-primary:   #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted:     #64748b;
+
+  --color-success-bg:     #14532d;
+  --color-warning-bg:     #451a03;
+  --color-danger-bg:      #450a0a;
+
+  --priority-high-bg:     #450a0a;
+  --priority-medium-bg:   #451a03;
+  --priority-low-bg:      #14532d;
+
+  --subject-1-bg: #1e1b4b;
+  --subject-2-bg: #083344;
+  --subject-3-bg: #2d1b00;
+  --subject-4-bg: #2d0a1e;
+  --subject-5-bg: #0a2e1a;
+  --subject-6-bg: #2e1a4a;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 24px rgba(0, 0, 0, 0.5);
+}
